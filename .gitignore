@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# OS files
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+*.log
+
+# React Native specific
+android/app/debug/
+android/app/release/
+ios/Pods/
+
+# Firebase/Google services (contains sensitive data)
+google-services.json
+GoogleService-Info.plist
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Lock files (optional - uncomment if you want to commit lock files)
+# package-lock.json
+# yarn.lock

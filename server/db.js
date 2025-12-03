@@ -5,9 +5,7 @@ const connectDB = async () => {
     await mongoose.connect(
       'mongodb+srv://Tharunkumar:MTK%4012b28@freshgoods.7azz85x.mongodb.net/PERISENSE?retryWrites=true&w=majority&appName=FreshGoods',
       {
-        useNewUrlParser: true,
-        useUnifiedTopology: true,
-        maxPoolSize: 20, // 🔧 Connection pool size
+        maxPoolSize: 20 // ✅ Keep this if you want a bigger pool size
       }
     );
     console.log('✅ MongoDB Connected to PERISENSE Cluster');
